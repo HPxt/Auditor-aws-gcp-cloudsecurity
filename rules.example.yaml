@@ -1,0 +1,16 @@
+high_risk_gcp_roles:
+  - roles/owner
+  - roles/editor
+  - roles/resourcemanager.projectIamAdmin
+  - roles/iam.securityAdmin
+  - roles/iam.serviceAccountAdmin
+
+high_risk_aws_managed_policies:
+  - AdministratorAccess
+  - IAMFullAccess
+  - PowerUserAccess
+
+blocked_wildcard_actions:
+  - "*"
+  - iam:*
+  - organizations:*
